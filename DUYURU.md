@@ -1,0 +1,1 @@
+bu wikide daha sonra haberler yer alıcak unutmayın
